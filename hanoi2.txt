@@ -1,0 +1,3 @@
+disks=5
+start=A
+goal=C
